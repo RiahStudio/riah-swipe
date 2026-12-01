@@ -8,7 +8,7 @@
 // cache is purged during activate, and skipWaiting + clients.claim makes the
 // new SW take over immediately rather than waiting for every tab to close.
 
-const SW_VERSION   = 'v1.0.0-oss';
+const SW_VERSION   = 'v1.0.1-oss';
 const SHELL_CACHE  = `rs-shell-${SW_VERSION}`;
 // Data cache is NOT versioned with the shell. Bumping SW_VERSION used to wipe
 // every cached deck image (~1GB) and then the picker re-downloaded them all,

@@ -1626,6 +1626,33 @@ img, svg { max-width: 100%; }
   margin: 0.85rem 0 0;
   opacity: 0.85;
 }
+/* Audio cards: the text-size slider scales the words like every other
+   card. Same sizes as before at 1. If the words outgrow the card, it
+   scrolls instead of cutting off the top. */
+#rs-surface .rs-card-kind-audio .rs-card-audio {
+  min-height: 0;
+  overflow-y: auto;
+  justify-content: safe center;
+}
+#rs-surface .rs-card-kind-audio .rs-audio-glyph { flex: 0 0 auto; }
+#rs-surface .rs-card-kind-audio .rs-card-tag {
+  font-size: calc(8.5px * var(--rs-card-size, 1));
+}
+#rs-surface .rs-card-kind-audio .rs-card-title {
+  font-size: calc(14px * var(--rs-card-size, 1));
+}
+#rs-surface .rs-card-kind-audio .rs-audio-line {
+  font-size: calc(18px * var(--rs-card-size, 1));
+}
+#rs-surface .rs-card-kind-audio .rs-card-preview,
+#rs-surface .rs-card-kind-audio .rs-card-notes-toggle {
+  font-size: calc(11px * var(--rs-card-size, 1));
+}
+#rs-surface .rs-card-kind-audio .rs-card-preview-bottom {
+  max-width: calc(600px * var(--rs-card-size, 1));
+  margin-left: auto;
+  margin-right: auto;
+}
 
 /* IMAGE / VIDEO — size slider grows the PICTURE and the review column. At 1 = as large as the leftover frame. Bigger =
    picture, box, note, and Yes/No all move down together so the whole
